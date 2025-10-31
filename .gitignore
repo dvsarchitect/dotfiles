@@ -1,0 +1,15 @@
+# Ignore any credentials or sensitive data
+*.credentials.json
+**/credentials/
+*.key
+*.pem
+*.env
+.env.*
+
+# Ignore local machine-specific files
+.DS_Store
+Thumbs.db
+*.log
+
+# Keep the configuration files we want to sync
+!claude/
